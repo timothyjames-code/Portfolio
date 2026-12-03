@@ -22,14 +22,17 @@ const experiences: Experience[] = [
     role: "Developer",
     period: "2024 - 2025",
     description:
-      "Production work on React and TypeScript interfaces, and backend features in Node.js and Python, including REST APIs. Used React Query for server state.",
+      "Production work mainly in Next.js: React and TypeScript interfaces, plus Node.js and Python backend features and REST APIs. Used React Query for server state. Web3 work was reading information from smart contracts and setting up test (fake) contracts to test against.",
     technologies: [
+      "Next.js",
       "React",
       "TypeScript",
       "Node.js",
       "Python",
       "React Query",
       "REST APIs",
+      "Web3",
+      "Smart Contracts",
     ],
     achievements: [
       "React and TypeScript interfaces in production",

@@ -55,6 +55,11 @@ export function Skills() {
             </div>
           ))}
         </div>
+
+        <p className="text-center text-muted-foreground mt-10 max-w-3xl mx-auto">
+          Also worked with Spring Boot and Java on a patient app project. That
+          was a project, not production experience.
+        </p>
       </div>
     </section>
   );
