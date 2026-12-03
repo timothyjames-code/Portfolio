@@ -25,17 +25,16 @@ export function Hero() {
             </p>
             <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
               <span className="h-1 w-1 rounded-full bg-primary animate-pulse" />
-              <span>Healthcare & Pharmacy Informatics</span>
+              <span>Pharmacist (PharmD)</span>
             </div>
           </div>
 
           <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            I'm a software engineer and pharmacist (PharmD) with a unique
-            background in healthcare and pharmacy informatics, building modern
-            web applications with React, Next.js, TypeScript, and Angular. I
-            enjoy turning complex workflows into clean, intuitive interfaces and
-            designing systems that scale—especially for healthcare apps and
-            programs.
+            I&apos;m a pharmacist (PharmD) and software engineer with one to two
+            years of production experience in React and TypeScript. I also build
+            backend features with Node.js and Python, work with REST APIs and
+            React Query, and I&apos;m learning SQL. I&apos;m interested in
+            healthcare software.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

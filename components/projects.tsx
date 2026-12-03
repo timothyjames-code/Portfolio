@@ -15,8 +15,7 @@ export function Projects() {
             Projects
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            A selection of my recent work showcasing modern web development
-            practices
+            Personal projects and notes linked from this site
           </p>
         </div>
 

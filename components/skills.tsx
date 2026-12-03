@@ -1,38 +1,19 @@
 const skillCategories = [
   {
     title: "Frontend",
-    skills: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Angular",
-      "Tailwind CSS",
-      "HTML/CSS",
-    ],
+    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "HTML/CSS"],
   },
   {
     title: "Backend",
-    skills: ["Java", "Spring Boot", "Node.js", "REST APIs", "Database Design"],
+    skills: ["Node.js", "Python", "REST APIs", "SQL (learning)"],
   },
   {
     title: "Tools & Technologies",
-    skills: [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "Webpack",
-      "Vite",
-      "React Query",
-    ],
+    skills: ["Git", "GitHub", "VS Code", "React Query"],
   },
   {
-    title: "Domain Expertise",
-    skills: [
-      "Healthcare Informatics",
-      "Pharmacy Systems",
-      "Pharmacy Informatics",
-      "Workflow Optimization",
-    ],
+    title: "Background",
+    skills: ["PharmD", "Pharmacy", "Healthcare"],
   },
 ];
 
@@ -46,7 +27,7 @@ export function Skills() {
             Skills
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Technologies and tools I work with to build modern applications
+            Production experience, personal projects, and what I am learning
           </p>
         </div>
 
@@ -74,6 +55,11 @@ export function Skills() {
             </div>
           ))}
         </div>
+
+        <p className="text-center text-muted-foreground mt-10 max-w-3xl mx-auto">
+          Also worked with Spring Boot and Java on a patient app project. That
+          was a project, not production experience.
+        </p>
       </div>
     </section>
   );
