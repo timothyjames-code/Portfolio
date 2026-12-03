@@ -19,8 +19,8 @@ interface Experience {
 const experiences: Experience[] = [
   {
     company: "MVHQ",
-    role: "Developer",
-    period: "2024 - 2025",
+    role: "Staff Software Engineer",
+    period: "Remote · Contract · March 2024 - March 2025",
     description:
       "Production work mainly in Next.js: React and TypeScript interfaces, plus Node.js and Python backend features and REST APIs. Used React Query for server state. Web3 work was reading information from smart contracts and setting up test (fake) contracts to test against.",
     technologies: [

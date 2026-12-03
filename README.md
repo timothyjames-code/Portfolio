@@ -35,4 +35,4 @@ npm run lint
 
 `NEXT_PUBLIC_SITE_URL` sets the metadata base URL, sitemap, and robots file. When it is unset, those fall back to `http://localhost:3000`.
 
-The hero Resume button links to `/resume.pdf`. That file is not in `public/` in this repository, so the link 404s until a PDF is added at `public/resume.pdf`.
+The hero Resume button links to `/resume.pdf` (`public/resume.pdf`).
