@@ -19,22 +19,21 @@ interface Experience {
 const experiences: Experience[] = [
   {
     company: "MVHQ",
-    role: "Frontend Developer",
+    role: "Developer",
     period: "2024 - 2025",
     description:
-      "Built web UI features for an NFT platform in Next.js, integrating frontend flows with on-chain contract interactions to support minting and asset management.",
+      "Production work on React and TypeScript interfaces, and backend features in Node.js and Python, including REST APIs. Used React Query for server state.",
     technologies: [
-      "Next.js",
       "React",
       "TypeScript",
-      "Web3",
-      "Ethers.js",
-      "Smart Contracts",
+      "Node.js",
+      "Python",
+      "React Query",
+      "REST APIs",
     ],
     achievements: [
-      "Implemented frontend workflows that trigger and track NFT contract transactions (mint, transfer, approvals)",
-      "Integrated wallet connectivity and transaction state UX (pending/confirmed/failed) to keep users informed",
-      "Collaborated with contract and product stakeholders to translate requirements into reliable UI flows",
+      "React and TypeScript interfaces in production",
+      "Node.js and Python backend work and REST APIs",
     ],
   },
 ];
@@ -48,7 +47,7 @@ export function Experience() {
             Experience
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            My professional journey in software engineering
+            Production software work
           </p>
         </div>
 
@@ -85,7 +84,7 @@ export function Experience() {
                 {exp.achievements && exp.achievements.length > 0 && (
                   <div>
                     <h4 className="text-sm font-semibold mb-2 text-foreground">
-                      Key Achievements:
+                      Work:
                     </h4>
                     <ul className="space-y-2">
                       {exp.achievements.map((achievement, achIndex) => (

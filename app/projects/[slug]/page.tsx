@@ -77,8 +77,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 <CardTitle>{project.caseStudy.title}</CardTitle>
               </CardHeader>
               <CardContent className="text-muted-foreground">
-                This is a technical deep dive into the safety-first workflow
-                design.
+                Notes on this project. The sections below describe what the
+                repository contains.
               </CardContent>
             </Card>
 

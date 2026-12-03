@@ -21,11 +21,11 @@ export const metadata: Metadata = {
   ),
   title: "Timothy James — Pharmacist (PharmD) & Software Engineer",
   description:
-    "Healthcare-first software engineer and pharmacist (PharmD) building modern web applications with React, Next.js, TypeScript, and Angular.",
+    "Pharmacist (PharmD) and software engineer. Production experience with React, TypeScript, Node.js, Python, REST APIs, and React Query.",
   openGraph: {
     title: "Timothy James — Pharmacist (PharmD) & Software Engineer",
     description:
-      "Healthcare-first software engineer and pharmacist (PharmD) building modern web applications with React, Next.js, TypeScript, and Angular.",
+      "Pharmacist (PharmD) and software engineer. Production experience with React, TypeScript, Node.js, Python, REST APIs, and React Query.",
     type: "website",
     locale: "en_US",
     url: "/",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Timothy James — Pharmacist (PharmD) & Software Engineer",
     description:
-      "Healthcare-first software engineer and pharmacist (PharmD) building modern web applications with React, Next.js, TypeScript, and Angular.",
+      "Pharmacist (PharmD) and software engineer. Production experience with React, TypeScript, Node.js, Python, REST APIs, and React Query.",
   },
 };
 
